@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wimports | Estilo Global</title>
+    <style>
+        /* Estilos Gerais */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #f4f4f4; color: #333; }
+
+        /* Cabeçalho */
+        header { background: #1a2a40; color: white; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; }
+        .logo { font-size: 1.5rem; font-weight: bold; color: #00d4bd; }
+        nav a { color: white; text-decoration: none; margin-left: 20px; font-weight: 500; }
+
+        /* Banner Principal */
+        .hero { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1350&q=80'); 
+                height: 400px; background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; color: white; text-align: center; flex-direction: column; }
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; }
+        .hero p { font-size: 1.2rem; margin-bottom: 20px; }
+        .btn-shop { background: #00d4bd; color: #1a2a40; padding: 12px 30px; text-decoration: none; font-weight: bold; border-radius: 5px; transition: 0.3s; }
+        .btn-shop:hover { background: white; }
+
+        /* Vitrine de Produtos */
+        .container { padding: 50px 5%; }
+        .section-title { text-align: center; margin-bottom: 40px; font-size: 2rem; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        
+        .card { background: white; padding: 15px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); text-align: center; transition: transform 0.3s; }
+        .card:hover { transform: translateY(-5px); }
+        .card img { width: 100%; border-radius: 5px; height: 250px; object-fit: cover; }
+        .card h3 { margin: 15px 0 10px; font-size: 1.1rem; }
+        .card .price { color: #1a2a40; font-weight: bold; font-size: 1.2rem; display: block; margin-bottom: 15px; }
+        .btn-buy { background: #1a2a40; color: white; padding: 10px; border: none; border-radius: 5px; cursor: pointer; width: 100%; text-decoration: none; display: inline-block; }
+        
+        /* Rodapé */
+        footer { background: #1a2a40; color: white; padding: 40px 5%; text-align: center; margin-top: 50px; }
+        .whatsapp-float { position: fixed; bottom: 20px; right: 20px; background: #25d366; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 30px; box-shadow: 2px 2px 10px rgba(0,0,0,0.2); text-decoration: none; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">WIMPORTS</div>
+        <nav>
+            <a href="#">Início</a>
+            <a href="#">Produtos</a>
+            <a href="#">Contato</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>ESTILO GLOBAL</h1>
+        <p>Produtos importados com entrega rápida para sua casa.</p>
+        <a href="#produtos" class="btn-shop">VER PRODUTOS</a>
+    </section>
+
+    <div class="container" id="produtos">
+        <h2 class="section-title">Destaques da Semana</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=500&q=80" alt="Jaqueta">
+                <h3>Jaqueta Premium W</h3>
+                <span class="price">R$ 499,90</span>
+                <a href="https://wa.me/SEUNUMERO" class="btn-buy">Comprar no WhatsApp</a>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=500&q=80" alt="Tenis">
+                <h3>Tênis Sport Import</h3>
+                <span class="price">R$ 299,90</span>
+                <a href="https://wa.me5551993113360/ class="btn-buy">Comprar no WhatsApp</a>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=500&q=80" alt="Relogio">
+                <h3>Relógio Minimalist</h3>
+                <span class="price">R$ 189,90</span>
+                <a href="https://wa.me/5551993113360 class="btn-buy">Comprar no WhatsApp</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Wimports - Sua Loja de Importados. Av general daltro filho, 123.</p>
+    </footer>
+
+    <a href="https://wa.me/5551993113360 class="whatsapp-float" target="_blank">
+        <i>WA</i>
+    </a>
+
+</body>
+</html>
